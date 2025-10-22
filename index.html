@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog post</title>
+    <link rel="stylesheet" href="/frontend/style.css" />
+</head>
+<body>
+    <div class="container">
+    <h2>Create a Blog Post</h2>
+    <form id="blogForm">
+      <input type="text" id="title" placeholder="Blog Title" required />
+      <input type="text" id="category" placeholder="Category" required />
+      <input type="text" id="description" placeholder="Short Description" required />
+      <textarea id="content" placeholder="Blog Content" rows="6" required></textarea>
+      <button type="submit">Submit Blog</button>
+    </form>
+
+    <p id="responseMsg"></p>
+
+    <hr />
+
+    <h3>Get a Blog by ID</h3>
+    <div class="blog-id-row">
+      <input type="number" id="blogId" placeholder="Enter Blog ID" />
+      <button id="getBlogBtn">Fetch Blog</button>
+    </div>
+
+    <div id="blogDisplay"></div>
+  </div>
+
+  <script src="/frontend/script.js"></script>
+</body>
+</html>

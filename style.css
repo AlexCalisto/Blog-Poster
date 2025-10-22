@@ -1,0 +1,102 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #1b1b1b;
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 600px;
+  width: 100%;
+  background: #272727;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+h2, h3 {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+input, textarea, button {
+  font-size: 16px;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 10px 0;
+}
+
+input, textarea {
+  width: 100%;
+  color: #ffffff;
+  box-sizing: border-box;
+  background: #0e0e0e;
+  border: none;
+}
+
+button {
+  background: #00ff95;
+  color: #272727;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #00c573;
+}
+
+#responseMsg {
+  font-weight: bold;
+  text-align: center;
+  color: #00e235;
+  margin-top: 10px;
+}
+
+#blogDisplay {
+  margin-top: 25px;
+  background: #0e0e0e;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  color: #8b8b8b;
+  line-height: 1.6;
+}
+
+
+.blog-id-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.blog-id-row input {
+  flex: 2;
+  color: #8b8b8b;
+}
+
+.blog-id-row button {
+  flex: 1;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #00ff95;
+  box-shadow: 0 0 5px #00c573;
+  outline: none;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+button:focus {
+  box-shadow: 0 0 5px #00c573;
+  outline: none;
+  transition: box-shadow 0.3s ease;
+}
+
